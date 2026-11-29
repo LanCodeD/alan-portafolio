@@ -16,7 +16,7 @@ export default function Hero() {
             </h1>
 
             <h2 className="text-2xl md:text-3xl font-semibold text-slate-300 mt-4">
-              Full Stack Developer
+              Desarrollador Web Full Stack
             </h2>
 
             <p className="text-slate-400 text-lg mt-6 max-w-xl leading-relaxed">
