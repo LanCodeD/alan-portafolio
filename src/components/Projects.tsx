@@ -35,7 +35,7 @@ const projects = [
       "Tailwindcss",
       "Cloudinary",
     ],
-    github: "https://github.com/LanCodeD/itsva_convenios",
+    github: "https://github.com/LanCodeD/itsva_convenios/tree/almacenamiento-local",
     images: [
       "/Image/proyectos/Convenios/convenios.png",
       "/Image/proyectos/Convenios/convenios2.png",
