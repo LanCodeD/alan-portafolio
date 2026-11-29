@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Portafolio Profesional - Alan Ricardo Ché Cahúm
 
-## Getting Started
+Portafolio profesional desarrollado para presentar mis habilidades, experiencia y proyectos como Ingeniero en Sistemas Computacionales y Full Stack Developer.
 
-First, run the development server:
+## 🌐 Demo
+
+https://tu-portafolio.vercel.app
+
+## 👨‍💻 Sobre mí
+
+Ingeniero en Sistemas Computacionales especializado en el desarrollo de aplicaciones web modernas utilizando tecnologías como React, Next.js, TypeScript, PHP y MySQL.
+
+## 🛠️ Tecnologías Utilizadas
+
+- Next.js
+- TypeScript
+- TailwindCSS
+- React
+- Git
+- GitHub
+- Vercel
+
+## ✨ Características
+
+- Diseño responsive
+- Navegación por secciones
+- Galería de proyectos
+- Carrusel de imágenes
+- Información profesional
+- Enlaces a GitHub y redes profesionales
+- Optimización para despliegue en Vercel
+
+## 📂 Proyectos Destacados
+
+### Generador de Notas de Servicio
+
+Aplicación de escritorio desarrollada para automatizar la generación de notas y seguimiento de equipos en talleres de reparación.
+
+### Sistema de Gestión de Convenios
+
+Plataforma para la administración y seguimiento de convenios institucionales.
+
+### Sistema de Vinculación
+
+Proyecto desarrollado durante residencia profesional para la gestión de convenios, bolsa de trabajo y procesos institucionales.
+
+### Sistema RBAC con Yii2
+
+Implementación de control de acceso basado en roles y permisos utilizando Yii2 Framework.
+
+## 🚀 Instalación
 
 ```bash
+git clone https://github.com/LanCodeD/alan-portafolio.git
+
+cd alan-portafolio
+
+npm install
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📬 Contacto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- GitHub: https://github.com/LanCodeD
+- Correo: lancode17@gmail.com
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Desarrollado por Alan Ricardo Ché Cahúm.
